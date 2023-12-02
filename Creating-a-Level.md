@@ -7,7 +7,7 @@ A piece in a level is defined by their
 * the location of their origin cell
 * rotation
 
-The **name id **is the name of the scene piece prefab in the Pieces project folder.
+The **name id** is the name of the scene piece prefab in the Pieces project folder.
 This piece would have the name id "piece_2":
 
 ![image](https://github.com/Saplings-Projects/Birthday-2024/assets/9286524/ee54f8d1-a37f-4490-9aeb-60496daef43a)
