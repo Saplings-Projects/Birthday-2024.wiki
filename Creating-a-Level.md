@@ -1,7 +1,10 @@
 A level is defined by an array of pieces that includes their placements and rotations
 ![image](https://github.com/Saplings-Projects/Birthday-2024/assets/9286524/61b61e7b-1470-48c1-bdf2-5954d5295b75)
 
-A piece in a level is defined by their name id, the location of their origin cell, and their rotation.
+A piece in a level is defined by their 
+* name id
+* the location of their origin cell
+* rotation
 
 The name id is the name of the scene piece prefab in the Pieces project folder.
 This piece would have the name id "piece_2":
