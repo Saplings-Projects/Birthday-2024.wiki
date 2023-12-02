@@ -7,12 +7,12 @@ A piece in a level is defined by their
 * the location of their origin cell
 * rotation
 
-The name id is the name of the scene piece prefab in the Pieces project folder.
+The **name id **is the name of the scene piece prefab in the Pieces project folder.
 This piece would have the name id "piece_2":
 
 ![image](https://github.com/Saplings-Projects/Birthday-2024/assets/9286524/ee54f8d1-a37f-4490-9aeb-60496daef43a)
 
-The origin cell is the top-most, left-most cell of a shape when not rotated (as shown below). All other cells of a shape are relative to the origin cell.
+The **origin cell** is the top-most, left-most cell of a shape when not rotated (as shown below). All other cells of a shape are relative to the origin cell.
 
 ![image](https://github.com/Saplings-Projects/Birthday-2024/assets/9286524/290fc740-5d71-4890-a351-8fa01b6a521f)
 
@@ -21,7 +21,7 @@ In this example, the grid position would be x=0 and y=-2:
 
 ![image](https://github.com/Saplings-Projects/Birthday-2024/assets/9286524/22a9326e-d3ee-46d6-bb8d-dea3a58aaa76)
 
-The last necessary value is the piece rotation. The rotation determines where the other shape cells are positioned relative to the origin cell.
+The last necessary value is the **piece rotation**. The rotation determines where the other shape cells are positioned relative to the origin cell.
 
 ![image](https://github.com/Saplings-Projects/Birthday-2024/assets/9286524/b70281ba-ddf5-4bff-b489-93d5867cdb09)
 
